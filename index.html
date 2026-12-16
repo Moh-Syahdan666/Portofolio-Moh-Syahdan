@@ -72,13 +72,14 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
 @media print{header.top,.toggle{display:none}body{background:#fff;color:#000}section{break-inside:avoid-page}}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:.8rem;margin:.6rem 0;align-items:start}figure{margin:0}.gallery img,figure video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--soft)}figcaption{font-size:.82rem;color:var(--muted);margin-top:.25rem}.evnote{margin:.6rem 0 0;padding:.5rem .8rem;border-left:3px solid var(--warn);background:var(--warn-bg);color:var(--ink);font-size:.88rem;border-radius:0 6px 6px 0}figure video{max-width:26rem}
 .ref.ok{border-style:solid;background:var(--surface)}
+.meta{margin:.2rem 0 .8rem;color:var(--muted);font-size:.92rem}.topshot{margin:0 0 1rem}.topshot img{width:auto;max-width:100%;max-height:24rem;object-fit:contain;border:1px solid var(--line);border-radius:8px;background:var(--soft)}.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.2rem 0 0}.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:10px;background:var(--brand);color:var(--brand-ink);font-weight:600;text-decoration:none}.btn.alt{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
 </style>
 </head>
 <body>
 <header class="top">
  <div class="wrap">
   <nav aria-label="Navigasi">
-   <a href="#profil">Profil</a><a href="#keahlian">Keahlian</a><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a><a href="#cocok">Kecocokan</a><a href="#referensi">Referensi</a>
+   <a href="#profil">Profil</a><a href="#keahlian">Keahlian</a><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a><a href="#cocok">Kecocokan</a><a href="#referensi">Referensi</a><a href="#kontak">Kontak</a>
   </nav>
   <button class="toggle" id="theme" type="button" aria-label="Ganti tema">Tema</button>
  </div>
@@ -152,6 +153,8 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
  <article class="case">
   <h3>Souffle by FakeCake</h3>
   <span class="status ok">Dipakai uji coba, belum ada pesanan nyata</span>
+  <p class="meta">Perancang dan penguji · React, TypeScript, Supabase</p>
+  <figure class="topshot"><img src="fakecake_admin-pesanan_01.webp" alt="Halaman admin Souffle by FakeCake: daftar pesanan dan status" loading="lazy"></figure>
   <dl>
    <dt>Masalah</dt><dd>Usaha pre-order souffle pancake milik sendiri butuh cara memesan, memantau status pesanan, dan menghitung biaya bahan serta margin tanpa pencatatan manual.</dd>
    <dt>Solusi</dt><dd>Web app dengan halaman pembeli, admin, dan kurir.</dd>
@@ -168,6 +171,8 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
  <article class="case">
   <h3>Japanese Focus OS</h3>
   <span class="status ok">Dipakai setiap hari</span>
+  <p class="meta">Perancang dan penguji · TypeScript, React, Capacitor (Android), Vitest</p>
+  <figure class="topshot"><img src="japanese_alarm-pagi_01.webp" alt="Layar alarm pagi Japanese Focus OS" loading="lazy"></figure>
   <dl>
    <dt>Masalah</dt><dd>Sulit fokus belajar bahasa Jepang karena gangguan notifikasi dan aplikasi lain.</dd>
    <dt>Solusi</dt><dd>Aplikasi Android yang memblokir aplikasi lain sampai target belajar harian selesai.</dd>
@@ -184,6 +189,7 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
  <article class="case">
   <h3>Aplikasi WiFi dan Ethernet untuk RT/RW Net (Conqueror Studio)</h3>
   <span class="status">Sekitar 60%, dibekukan sebelum pilot</span>
+  <p class="meta">Perancang sistem · Payment gateway dan Mikrotik (masih rancangan)</p>
   <dl>
    <dt>Masalah</dt><dd>Pemilik RT/RW net masih mencetak kode voucher WiFi secara manual.</dd>
    <dt>Solusi</dt><dd>Penjualan voucher online lewat payment gateway (QRIS, Dana, e-wallet) dalam satu aplikasi bersama modul pembayaran, OLT, langganan, dan kemitraan.</dd>
@@ -198,6 +204,8 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
  <article class="case">
   <h3>Website: Conqueror Studio dan Historia Moment</h3>
   <span class="status ok">Online</span>
+  <p class="meta">Desain dan arahan, dibantu AI · Next.js, React, TypeScript, Vercel</p>
+  <figure class="topshot"><img src="conqueror_hero-desktop_01.webp" alt="Beranda situs Conqueror Studio" loading="lazy"></figure>
   <dl>
    <dt>Conqueror Studio</dt><dd>Situs agensi saya bersama rekan (Next.js, React, TypeScript). Desain dari saya (menggabungkan beberapa referensi situs), sedangkan animasi dan pengodean dibantu AI. <a href="https://conqueror-studio-website-ten.vercel.app/">Situs</a> | <a href="https://github.com/Moh-Syahdan666/conqueror-studio-website">Repositori</a></dd>
    <dt>Historia Moment</dt><dd>Landing page fotografer (proyek pertama saya dengan AI, 2025): satu halaman berisi galeri, tentang, kontak, dan paket harga, dengan tujuan mengarahkan calon klien ke WhatsApp. Tanpa database. <a href="https://historiamoment.vercel.app/">Situs</a></dd>
@@ -209,6 +217,7 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
  <article class="case">
   <h3>Ujikom SPP Sekolah (2020)</h3>
   <span class="status ok">Dibuat sebelum memakai AI</span>
+  <p class="meta">Dikerjakan sendiri · PHP, MySQL · 2020</p>
   <dl>
    <dt>Masalah</dt><dd>Guru memberi tema aplikasi pembayaran listrik PLN dengan kode awal yang berantakan. Saya membangunnya ulang menjadi aplikasi pembayaran SPP sekolah.</dd>
    <dt>Fitur</dt><dd>Login dua level (admin dan pengunjung), pengelolaan data kelas, siswa, dan pembayaran, laporan, serta pencarian.</dd>
@@ -254,6 +263,16 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
  <div class="ref ok"><b>Pak Ando</b>, pelaksana/manager event. Hubungan: atasan di lokasi event.</div>
  
  
+</section>
+<section id="kontak">
+ <h2>Hubungi saya</h2>
+ <p class="note">Saya siap mengikuti proses seleksi dan dapat mulai bekerja 2 hari setelah dinyatakan diterima.</p>
+ <div class="cta">
+  <a class="btn" href="https://wa.me/6285723191484">WhatsApp 0857-2319-1484</a>
+  <a class="btn alt" href="mailto:moh.syahdan1@gmail.com">moh.syahdan1@gmail.com</a>
+  <a class="btn alt" href="https://github.com/Moh-Syahdan666">GitHub</a>
+  <a class="btn alt" href="https://instagram.com/Syahdan.0">Instagram</a>
+ </div>
 </section>
 </main>
 
