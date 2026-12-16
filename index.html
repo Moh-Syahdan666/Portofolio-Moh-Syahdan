@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moh. Syahdan | Portofolio Staf Teknologi Informasi</title>
+<meta name="description" content="Portofolio Moh. Syahdan, lulusan SMK RPL: pengalaman lab, jaringan, dan proyek aplikasi untuk lamaran Staf TI RS Adhyaksa Banten.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f8f8;--surface:#ffffff;--ink:#14262b;--muted:#53666b;--line:#cfdcdd;--brand:#0d5c63;--brand-ink:#ffffff;--soft:#dcefee;--warn:#8a5a00;--warn-bg:#fbefd4;
+--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--serif:"Fraunces",Georgia,"Times New Roman",serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b1e;--surface:#16262a;--ink:#e6f0f0;--muted:#9ab1b4;--line:#2b4146;--brand:#5fc3c9;--brand-ink:#08262a;--soft:#183439;--warn:#f0c46a;--warn-bg:#352b12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1b1e;--surface:#16262a;--ink:#e6f0f0;--muted:#9ab1b4;--line:#2b4146;--brand:#5fc3c9;--brand-ink:#08262a;--soft:#183439;--warn:#f0c46a;--warn-bg:#352b12;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 var(--sans)}
+a{color:var(--brand)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;gap:1rem;align-items:center;justify-content:space-between;padding-top:.7rem;padding-bottom:.7rem}
+nav{display:flex;gap:1.1rem;overflow-x:auto;font-size:.92rem;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--brand)}
+.hero{padding:3.5rem 0 2.5rem}
+.hero h1{font:600 clamp(2.4rem,7vw,4.2rem)/1.05 var(--serif);margin:0 0 .4rem;letter-spacing:-.02em}
+.role{font-size:1.15rem;color:var(--brand);font-weight:600;margin:0 0 1.2rem}
+.lead{max-width:44rem;font-size:1.08rem}
+.contact{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.4rem 0 0;padding:0;list-style:none}
+.contact a,.contact span{display:inline-block;padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);text-decoration:none;font-size:.92rem}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(12rem,1fr));gap:1rem;margin:2rem 0 0}
+.facts div{border-left:3px solid var(--brand);padding-left:.8rem}
+.facts strong{display:block;font:600 1.05rem var(--sans)}
+.facts span{color:var(--muted);font-size:.9rem}
+section{padding:2.6rem 0;border-top:1px solid var(--line)}
+h2{font:600 clamp(1.6rem,4vw,2.1rem)/1.15 var(--serif);margin:0 0 .5rem;letter-spacing:-.01em}
+h3{font:600 1.1rem var(--sans);margin:1.6rem 0 .5rem}
+.note{color:var(--muted);max-width:44rem}
+.ledger{margin:1.2rem 0 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.ledger h3{margin:0;padding:.7rem 1rem;background:var(--soft);font-size:.95rem}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) 8.5rem minmax(0,1.4fr);gap:.8rem;padding:.7rem 1rem;border-top:1px solid var(--line);align-items:start}
+.row b{font-weight:500}
+.row small{color:var(--muted)}
+.lvl{justify-self:start;font-size:.82rem;font-weight:600;padding:.12rem .65rem;border-radius:999px;white-space:nowrap}
+.l-a{background:var(--brand);color:var(--brand-ink)}
+.l-m{background:var(--soft);color:var(--brand);border:1px solid var(--brand)}
+.l-d{background:transparent;color:var(--ink);border:1px solid var(--muted)}
+.l-n{background:transparent;color:var(--muted);border:1px dashed var(--muted)}
+@media (max-width:640px){.row{grid-template-columns:1fr auto}.row small{grid-column:1/-1}}
+.case{margin:1.6rem 0 0;padding:1.3rem;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.case h3{margin:0 0 .2rem;font:600 1.3rem var(--serif)}
+.status{display:inline-block;margin:.3rem 0 .9rem;padding:.12rem .7rem;border-radius:999px;font-size:.84rem;font-weight:600;background:var(--warn-bg);color:var(--warn)}
+.status.ok{background:var(--soft);color:var(--brand)}
+dl{margin:0;display:grid;grid-template-columns:9.5rem 1fr;gap:.55rem 1.2rem}
+dt{font-weight:600;color:var(--muted)}
+dd{margin:0;max-width:42rem}
+@media (max-width:640px){dl{grid-template-columns:1fr}dt{margin-top:.5rem}}
+.shot{display:inline-block;margin:.25rem .4rem .25rem 0;padding:.5rem .8rem;border:1.5px dashed var(--muted);border-radius:8px;font-size:.84rem;color:var(--muted)}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.3rem 1.3rem;max-width:44rem}
+.timeline li::before{content:"";position:absolute;left:-6px;top:.55rem;width:10px;height:10px;border-radius:50%;background:var(--brand)}
+.timeline strong{display:block}
+.fit{display:grid;gap:1rem;margin-top:1.2rem}
+.fit p{margin:0;padding:1rem 1.1rem;border-left:4px solid var(--brand);background:var(--surface);border-radius:0 8px 8px 0;max-width:46rem}
+.fit b{display:block}
+.ref{padding:.8rem 1rem;border:1px dashed var(--muted);border-radius:8px;margin-top:.7rem;max-width:44rem}
+footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+.toggle{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:.3rem .8rem;font:inherit;font-size:.85rem;cursor:pointer}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header.top,.toggle{display:none}body{background:#fff;color:#000}section{break-inside:avoid-page}}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:.8rem;margin:.6rem 0;align-items:start}figure{margin:0}.gallery img,figure video{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px;background:var(--soft)}figcaption{font-size:.82rem;color:var(--muted);margin-top:.25rem}.evnote{margin:.6rem 0 0;padding:.5rem .8rem;border-left:3px solid var(--warn);background:var(--warn-bg);color:var(--ink);font-size:.88rem;border-radius:0 6px 6px 0}figure video{max-width:26rem}
+.ref.ok{border-style:solid;background:var(--surface)}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap">
+  <nav aria-label="Navigasi">
+   <a href="#profil">Profil</a><a href="#keahlian">Keahlian</a><a href="#proyek">Proyek</a><a href="#pengalaman">Pengalaman</a><a href="#cocok">Kecocokan</a><a href="#referensi">Referensi</a>
+  </nav>
+  <button class="toggle" id="theme" type="button" aria-label="Ganti tema">Tema</button>
+ </div>
+</header>
+
+<main class="wrap">
+<div class="hero" id="profil">
+ <h1>Moh. Syahdan</h1>
+ <p class="role">Calon Staf Teknologi Informasi, RS Adhyaksa Banten</p>
+ <p class="lead">Lulusan SMK Informatika CBI jurusan Rekayasa Perangkat Lunak (2017–2020) yang tumbuh di keluarga berlatar IT dan memakai komputer sejak usia 7 tahun. Saya merawat 90 komputer di tiga lab sekolah bersama tim, menangani server yang terputus saat ujian hingga pulih sekitar 15 menit, dan sejak 2025 merancang serta menguji aplikasi web dan Android dengan bantuan AI. Saya terbiasa bekerja shift malam dan akhir pekan, dan selalu meminta izin atasan serta mengikuti prosedur sebelum bertindak.</p>
+ <ul class="contact">
+  <li><a href="https://wa.me/">WhatsApp [isi nomor dari CV]</a></li>
+  <li><a href="mailto:">Email [isi dari CV]</a></li>
+  <li><a href="https://github.com/Moh-Syahdan666">GitHub</a></li>
+  <li><span>Instagram: Syahdan.0</span></li>
+  <li><span>Sukabumi, siap pindah ke Banten</span></li>
+ </ul>
+ <div class="facts">
+  <div><strong>90 komputer</strong><span>3 lab sekolah, tim 6 orang, 4 hari kerja</span></div>
+  <div><strong>15 menit</strong><span>server sekolah pulih saat ujian nasional</span></div>
+  <div><strong>2 hari</strong><span>siap mulai setelah dinyatakan diterima</span></div>
+ </div>
+</div>
+
+<section id="keahlian">
+ <h2>Keahlian dan level jujur</h2>
+ <p class="note">Level saya tulis apa adanya. Yang belum pernah dipraktikkan ditandai belum pernah.</p>
+
+ <div class="ledger">
+  <h3>Jaringan</h3>
+  <div class="row"><b>Crimping kabel LAN, pengaturan IP</b><span class="lvl l-m">Menengah</span><small>Lab 90 unit, warnet</small></div>
+  <div class="row"><b>WiFi dan access point</b><span class="lvl l-m">Menengah</span><small>Konfigurasi repeater [konfirmasi dan tambah bukti]</small></div>
+  <div class="row"><b>Mikrotik dan VLAN</b><span class="lvl l-n">Belum pernah</span><small>Paham konsep; belum diuji di lapangan</small></div>
+ </div>
+ <div class="ledger">
+  <h3>Hardware dan sistem operasi</h3>
+  <div class="row"><b>Perakitan PC, ganti sparepart</b><span class="lvl l-a">Mahir</span><small>Lab sekolah, warnet</small></div>
+  <div class="row"><b>Instalasi Windows, troubleshooting</b><span class="lvl l-a">Mahir</span><small>Instal ulang 90 + 8 unit</small></div>
+  <div class="row"><b>Linux, virus dan malware</b><span class="lvl l-d">Dasar</span><small>Pengetahuan dasar</small></div>
+  <div class="row"><b>Printer</b><span class="lvl l-d">Dasar</span><small>Paham dasar</small></div>
+ </div>
+ <div class="ledger">
+  <h3>Server, database, dan pemrograman</h3>
+  <div class="row"><b>Server</b><span class="lvl l-n">Belum pernah</span><small>Belum pernah mengelola server</small></div>
+  <div class="row"><b>Database</b><span class="lvl l-d">Dasar</span><small>MySQL dan phpMyAdmin (SMK), Supabase (2025, dibantu AI)</small></div>
+  <div class="row"><b>PHP native</b><span class="lvl l-d">Dasar</span><small>Ujikom 2020, dikerjakan sendiri</small></div>
+  <div class="row"><b>Aplikasi web dan Android modern</b><span class="lvl l-m">Menengah</span><small>Dibangun dengan bantuan AI; peran saya merancang, mengatur keamanan akses, dan menguji</small></div>
+ </div>
+ <div class="ledger">
+  <h3>Lainnya</h3>
+  <div class="row"><b>Keamanan dasar</b><span class="lvl l-d">Dasar</span><small>Pemisahan hak akses, data sensitif dibatasi</small></div>
+  <div class="row"><b>CCTV</b><span class="lvl l-d">Dasar (teori)</span><small>Belum praktik</small></div>
+  <div class="row"><b>Helpdesk</b><span class="lvl l-n">Belum pernah</span><small>Sedang dilatih lewat simulasi tiket</small></div>
+  <div class="row"><b>Backup dan restore</b><span class="lvl l-n">Belum pernah</span><small>Sedang dilatih</small></div>
+ </div>
+
+ <h3>Soft skill, dengan contoh nyata</h3>
+ <ul>
+  <li>Komunikasi dengan non-IT: menampung harapan perwakilan owner RT/RW net dan menyederhanakan halaman pembelian aplikasinya.</li>
+  <li>Tekanan dan jam kerja: shift malam, akhir pekan, event dengan jam kerja sekitar 17 jam.</li>
+  <li>Kerja tim: mengarahkan tim 6 orang di lab dan jadi koordinator tim 10 orang di event.</li>
+  <li>Ketelitian: input dan pencocokan faktur STNKB saat PKL.</li>
+  <li>Belajar mandiri: seluruh keahlian TI saya pelajari dari YouTube, komunitas, dan AI.</li>
+ </ul>
+</section>
+
+<section id="proyek">
+ <h2>Proyek</h2>
+ <p class="note">Beberapa proyek saya bangun dengan bantuan AI. Di setiap proyek saya tuliskan bagian yang saya kerjakan dan bagian yang dikerjakan AI.</p>
+
+ <article class="case">
+  <h3>Souffle by FakeCake</h3>
+  <span class="status ok">Dipakai uji coba, belum ada pesanan nyata</span>
+  <dl>
+   <dt>Masalah</dt><dd>Usaha pre-order souffle pancake milik sendiri butuh cara memesan, memantau status pesanan, dan menghitung biaya bahan serta margin tanpa pencatatan manual.</dd>
+   <dt>Solusi</dt><dd>Web app dengan halaman pembeli, admin, dan kurir.</dd>
+   <dt>Alur sistem</dt><dd>Pembeli memilih topping dan glaze, mengisi alamat, lalu membayar (COD, QRIS, atau transfer). Admin memverifikasi bukti transfer. Pindai QR pertama mengubah status menjadi dibaking, pindai kedua menjadi dikirim dan pelanggan diberi tahu, lalu kurir memindai QR ketiga untuk memastikan pesanan sesuai pelanggan. Stok bahan berkurang otomatis, dan resep serta harga bahan menghasilkan biaya dan margin.</dd>
+   <dt>Keamanan dan error</dt><dd>Akun admin dan kurir terpisah dengan hak akses berbeda. Bukti transfer hanya bisa dilihat admin. Pindai QR yang sama dibatasi 5 menit agar status sempat diperbarui. Bukti transfer yang salah ditangkap lewat verifikasi manual.</dd>
+   <dt>Peran saya</dt><dd>Merancang alur, aturan status QR, kebutuhan bahan dan margin, serta menguji skenario. Kode dibantu AI, dan rumus perhitungan dibuat AI dari konsep yang saya jelaskan.</dd>
+   <dt>Teknologi</dt><dd>React, TypeScript, Supabase, Cloudflare Pages.</dd>
+   <dt>Hasil</dt><dd>Pembayaran masih diverifikasi manual karena biaya payment gateway belum terjangkau.</dd>
+   <dt>Bukti</dt><dd><a href="https://souffle-by-fakecake.pages.dev/">Situs</a> | <a href="https://github.com/Moh-Syahdan666/fake-cake-po-web">Repositori</a><br><p class="evnote">Tangkapan diambil dari antarmuka asli dengan data demo lokal, bukan transaksi nyata. Pembayaran yang ditampilkan hanya transfer contoh, dan pindai QR fisik belum direkam.</p><div class="gallery"><figure><a href="bukti/fakecake_menu-desktop_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_menu-desktop_01.webp" alt="Beranda pembeli: jadwal PO dan paket" loading="lazy"></a><figcaption>Beranda pembeli: jadwal PO dan paket</figcaption></figure><figure><a href="bukti/fakecake_topping-glaze_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_topping-glaze_01.webp" alt="Perakit cake: topping dan glaze" loading="lazy"></a><figcaption>Perakit cake: topping dan glaze</figcaption></figure><figure><a href="bukti/fakecake_pembayaran-transfer_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_pembayaran-transfer_01.webp" alt="Pembayaran transfer (rekening contoh)" loading="lazy"></a><figcaption>Pembayaran transfer (rekening contoh)</figcaption></figure><figure><a href="bukti/fakecake_admin-pesanan_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_admin-pesanan_01.webp" alt="Admin: daftar pesanan dan status" loading="lazy"></a><figcaption>Admin: daftar pesanan dan status</figcaption></figure><figure><a href="bukti/fakecake_admin_verifikasi-pembayaran_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_admin_verifikasi-pembayaran_01.webp" alt="Admin: verifikasi pembayaran" loading="lazy"></a><figcaption>Admin: verifikasi pembayaran</figcaption></figure><figure><a href="bukti/fakecake_admin_scan-qr_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_admin_scan-qr_01.webp" alt="Admin: panel Scan Status (kamera tidak dijalankan)" loading="lazy"></a><figcaption>Admin: panel Scan Status (kamera tidak dijalankan)</figcaption></figure><figure><a href="bukti/fakecake_admin_resep-stok_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_admin_resep-stok_01.webp" alt="Admin: resep dan stok bahan" loading="lazy"></a><figcaption>Admin: resep dan stok bahan</figcaption></figure><figure><a href="bukti/fakecake_admin_biaya-margin_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_admin_biaya-margin_01.webp" alt="Admin: omzet, pengeluaran, laba (angka contoh)" loading="lazy"></a><figcaption>Admin: omzet, pengeluaran, laba (angka contoh)</figcaption></figure><figure><a href="bukti/fakecake_kurir_daftar-pengantaran_01.webp" target="_blank" rel="noopener"><img src="bukti/fakecake_kurir_daftar-pengantaran_01.webp" alt="Kurir: daftar pengantaran" loading="lazy"></a><figcaption>Kurir: daftar pengantaran</figcaption></figure><figure><a href="bukti/github_fakecake_repo_01.webp" target="_blank" rel="noopener"><img src="bukti/github_fakecake_repo_01.webp" alt="Repositori publik di GitHub" loading="lazy"></a><figcaption>Repositori publik di GitHub</figcaption></figure></div></dd>
+   <dt>Pengujian</dt><dd>Build lulus. Tes otomatis: 146 lulus, 1 gagal (verifikasi 15 Desember 2026, rincian di VERIFICATION.md pada repo).</dd>
+  </dl>
+ </article>
+
+ <article class="case">
+  <h3>Japanese Focus OS</h3>
+  <span class="status ok">Dipakai setiap hari</span>
+  <dl>
+   <dt>Masalah</dt><dd>Sulit fokus belajar bahasa Jepang karena gangguan notifikasi dan aplikasi lain.</dd>
+   <dt>Solusi</dt><dd>Aplikasi Android yang memblokir aplikasi lain sampai target belajar harian selesai.</dd>
+   <dt>Alur sistem</dt><dd>Alarm 04.30 hanya mati jika memindai QR yang sudah disiapkan dan menjawab soal bahasa Jepang. Setelah jeda 15 menit untuk salat, halaman home menampilkan tugas (Anki, membaca, listening, immersion). Selama tugas belum selesai, membuka aplikasi lain langsung diblokir dan dikembalikan ke home. Untuk video dan membaca, pewaktu berjalan otomatis dengan target minimal 30 menit.</dd>
+   <dt>Integrasi</dt><dd>Anki, Todai, Shinobi, YouTube, dan Pocket Casts, dibaca lewat layanan Aksesibilitas Android dengan membandingkan data sebelum dan sesudah sesi.</dd>
+   <dt>Keamanan</dt><dd>Progres disimpan lokal di HP. Saya sadar izin Aksesibilitas sensitif: aplikasi m-banking pernah menolak berjalan saat izin aktif, jadi izin saya matikan dulu sebelum membuka m-banking.</dd>
+   <dt>Peran saya</dt><dd>Merancang alur dan aturan, menguji semua skenario, dan mengembangkan fitur animasi bersama AI. Kode, termasuk bagian Aksesibilitas, ditulis AI.</dd>
+   <dt>Teknologi</dt><dd>TypeScript, React, Vite, Capacitor (Android), Vitest.</dd>
+   <dt>Bukti</dt><dd><a href="https://github.com/Moh-Syahdan666/japanese-focus-os">Repositori</a> <p class="evnote">Tiga gambar pertama diambil dari HP asli. Saat diambil, layanan Aksesibilitas Nonaktif, sehingga pemblokiran aplikasi dan jeda salat tidak ikut direkam. Dua gambar arsip adalah versi akhir Oktober 2026.</p><div class="gallery"><figure><a href="bukti/japanese_alarm-pagi_01.webp" target="_blank" rel="noopener"><img src="bukti/japanese_alarm-pagi_01.webp" alt="Layar alarm pagi dengan tantangan QR (HP asli)" loading="lazy"></a><figcaption>Layar alarm pagi dengan tantangan QR (HP asli)</figcaption></figure><figure><a href="bukti/japanese_izin-prasyarat_01.webp" target="_blank" rel="noopener"><img src="bukti/japanese_izin-prasyarat_01.webp" alt="Pengaman yang meminta kelengkapan izin (HP asli)" loading="lazy"></a><figcaption>Pengaman yang meminta kelengkapan izin (HP asli)</figcaption></figure><figure><a href="bukti/japanese_aksesibilitas_01.webp" target="_blank" rel="noopener"><img src="bukti/japanese_aksesibilitas_01.webp" alt="Pengaturan Aksesibilitas Android, saat itu Nonaktif (HP asli)" loading="lazy"></a><figcaption>Pengaturan Aksesibilitas Android, saat itu Nonaktif (HP asli)</figcaption></figure><figure><a href="bukti/japanese_home-selesai-arsip_01.webp" target="_blank" rel="noopener"><img src="bukti/japanese_home-selesai-arsip_01.webp" alt="Arsip Oktober 2026: home dengan sesi selesai" loading="lazy"></a><figcaption>Arsip Oktober 2026: home dengan sesi selesai</figcaption></figure><figure><a href="bukti/japanese_sesi-berjalan-arsip_01.webp" target="_blank" rel="noopener"><img src="bukti/japanese_sesi-berjalan-arsip_01.webp" alt="Arsip Oktober 2026: timer sesi berjalan" loading="lazy"></a><figcaption>Arsip Oktober 2026: timer sesi berjalan</figcaption></figure><figure><a href="bukti/github_japanese_repo_01.webp" target="_blank" rel="noopener"><img src="bukti/github_japanese_repo_01.webp" alt="Repositori publik di GitHub" loading="lazy"></a><figcaption>Repositori publik di GitHub</figcaption></figure></div></dd>
+   <dt>Pengujian</dt><dd>Build lulus. Tes otomatis: 337 lulus, 8 gagal, 2 dilewati (verifikasi 15 Desember 2026, rincian di VERIFICATION.md pada repo).</dd>
+  </dl>
+ </article>
+
+ <article class="case">
+  <h3>Aplikasi WiFi dan Ethernet untuk RT/RW Net (Conqueror Studio)</h3>
+  <span class="status">Sekitar 60%, dibekukan sebelum pilot</span>
+  <dl>
+   <dt>Masalah</dt><dd>Pemilik RT/RW net masih mencetak kode voucher WiFi secara manual.</dd>
+   <dt>Solusi</dt><dd>Penjualan voucher online lewat payment gateway (QRIS, Dana, e-wallet) dalam satu aplikasi bersama modul pembayaran, OLT, langganan, dan kemitraan.</dd>
+   <dt>Alur sistem</dt><dd>Pelanggan membuka situs, membayar, lalu voucher dibuat dan dikirim otomatis. Dirancang terhubung ke Mikrotik. Owner dan teknisi punya akun dan halaman masing-masing.</dd>
+   <dt>Peran saya</dt><dd>Perancang sistem dan pengembang berbantuan AI dalam agensi bersama rekan: desain, keamanan, dan arahan pemrograman.</dd>
+   <dt>Status jujur</dt><dd>Sudah diuji dan di-debug, tetapi proyek dibekukan karena kendala internal klien. Belum dipasang di server klien, integrasi Mikrotik belum diuji lapangan, dan saat ini menunggu rekan melakukan redeploy.</dd>
+   <dt>Pelajaran</dt><dd>Versi pertama jauh dari bayangan perwakilan owner. Saya menempatkan diri sebagai pembeli dan sebagai admin, lalu menyederhanakan halaman pembelian dan admin. Perubahan itu diterima.</dd>
+   <dt>Bukti</dt><dd><span class="shot">[Link demo setelah redeploy]</span><span class="shot">[Dokumen rancangan]</span> (belum tersedia)</dd>
+  </dl>
+ </article>
+
+ <article class="case">
+  <h3>Website: Conqueror Studio dan Historia Moment</h3>
+  <span class="status ok">Online</span>
+  <dl>
+   <dt>Conqueror Studio</dt><dd>Situs agensi saya bersama rekan (Next.js, React, TypeScript). Desain dari saya (menggabungkan beberapa referensi situs), sedangkan animasi dan pengodean dibantu AI. <a href="https://conqueror-studio-website-ten.vercel.app/">Situs</a> | <a href="https://github.com/Moh-Syahdan666/conqueror-studio-website">Repositori</a></dd>
+   <dt>Historia Moment</dt><dd>Landing page fotografer (proyek pertama saya dengan AI, 2025): satu halaman berisi galeri, tentang, kontak, dan paket harga, dengan tujuan mengarahkan calon klien ke WhatsApp. Tanpa database. <a href="https://historiamoment.vercel.app/">Situs</a></dd>
+   <dt>Bukti Conqueror Studio</dt><dd>Build lulus. Tes otomatis: 50 lulus, 0 gagal.<div class="gallery"><figure><a href="bukti/conqueror_hero-desktop_01.webp" target="_blank" rel="noopener"><img src="bukti/conqueror_hero-desktop_01.webp" alt="Hero desktop (salinan lokal)" loading="lazy"></a><figcaption>Hero desktop (salinan lokal)</figcaption></figure><figure><a href="bukti/conqueror_layanan-desktop_01.webp" target="_blank" rel="noopener"><img src="bukti/conqueror_layanan-desktop_01.webp" alt="Bagian layanan" loading="lazy"></a><figcaption>Bagian layanan</figcaption></figure><figure><a href="bukti/conqueror_portofolio-desktop_01.webp" target="_blank" rel="noopener"><img src="bukti/conqueror_portofolio-desktop_01.webp" alt="Bagian Featured Work" loading="lazy"></a><figcaption>Bagian Featured Work</figcaption></figure><figure><a href="bukti/github_conqueror_repo_01.webp" target="_blank" rel="noopener"><img src="bukti/github_conqueror_repo_01.webp" alt="Repositori publik di GitHub" loading="lazy"></a><figcaption>Repositori publik di GitHub</figcaption></figure></div><figure><video controls muted loop playsinline preload="none" src="bukti/conqueror_animasi-hero.mp4"></video><figcaption>Animasi hero Conqueror Studio (rekaman 4 detik dari salinan lokal)</figcaption></figure></dd>
+   <dt>Bukti Historia Moment</dt><dd><div class="gallery"><figure><a href="bukti/historia_hero-desktop_01.webp" target="_blank" rel="noopener"><img src="bukti/historia_hero-desktop_01.webp" alt="Hero desktop: layanan fotografi dan tautan ke galeri" loading="lazy"></a><figcaption>Hero desktop: layanan fotografi dan tautan ke galeri</figcaption></figure><figure><a href="bukti/historia_hero-ponsel_01.webp" target="_blank" rel="noopener"><img src="bukti/historia_hero-ponsel_01.webp" alt="Tata letak di ponsel" loading="lazy"></a><figcaption>Tata letak di ponsel</figcaption></figure><figure><a href="bukti/historia_paket-desktop_01.webp" target="_blank" rel="noopener"><img src="bukti/historia_paket-desktop_01.webp" alt="Paket layanan dan harga" loading="lazy"></a><figcaption>Paket layanan dan harga</figcaption></figure></div></dd>
+  </dl>
+ </article>
+
+ <article class="case">
+  <h3>Ujikom SPP Sekolah (2020)</h3>
+  <span class="status ok">Dibuat sebelum memakai AI</span>
+  <dl>
+   <dt>Masalah</dt><dd>Guru memberi tema aplikasi pembayaran listrik PLN dengan kode awal yang berantakan. Saya membangunnya ulang menjadi aplikasi pembayaran SPP sekolah.</dd>
+   <dt>Fitur</dt><dd>Login dua level (admin dan pengunjung), pengelolaan data kelas, siswa, dan pembayaran, laporan, serta pencarian.</dd>
+   <dt>Teknologi</dt><dd>PHP native dan MySQL, dijalankan lokal dengan XAMPP.</dd>
+   <dt>Peran saya</dt><dd>Membangun ulang aplikasi sendiri berdasarkan kode awal dari guru. Aplikasi belum di-deploy.</dd>
+  </dl>
+ </article>
+</section>
+
+<section id="pengalaman">
+ <h2>Pengalaman dan pencapaian</h2>
+ <ul class="timeline">
+  <li><strong>Asisten penanggung jawab lab komputer SMK (kelas 2)</strong>Bersama tim 6 orang menyiapkan 90 komputer di 3 lab untuk ujian nasional dalam 4 hari kerja: pembersihan, pengecekan, instal ulang, pemasangan kabel, dan setting IP tiap unit. Diberi wewenang mengatur dan mengajari tim. Konfigurasi server dan router ditangani penanggung jawab lab.</li>
+  <li><strong>Gangguan saat ujian nasional</strong>Server sekolah terputus dari server pusat karena kabel LAN lama rusak. Kabel RJ45 cadangan sudah disiapkan sebelumnya dan langsung diganti, server pulih sekitar 15 menit.</li>
+  <li><strong>Maintenance warnet (sekitar 2018)</strong>8 unit komputer: ganti sparepart, instal ulang, setting jaringan dan billing. Konfigurasi IP ke server dipelajari lewat tutorial. Pemilik warnet bersedia menjadi referensi.</li>
+  <li><strong>PKL Samsat Cibadak (Oktober sampai Desember 2018)</strong>Input dan pengarsipan faktur STNKB dengan pencocokan data ke sistem, memakai aplikasi lokal yang terhubung ke server pusat.</li>
+  <li><strong>PT Dragon Produk Indonesia</strong>Shift malam dan akhir pekan. Saat mesin bermasalah dan target harian dikejar, saya meminta izin ketua divisi sebelum mengganti bagian mesin. Mesin pulih dalam sekitar 1 jam, target hari itu tidak tercapai, dan pelajarannya: tetap tenang, jangan sembrono.</li>
+  <li><strong>Event DWP (2024)</strong>Ditunjuk mandor sebagai koordinator antara divisi rigging/scaffolding dan divisi bedrock, membimbing tim 10 orang (termasuk saya), kerja sekitar 17 jam.</li>
+  <li><strong>Bakmi GM (2025 sampai Februari 2026) dan pekerjaan lain</strong>[Salin periode dan posisi dari CV]</li>
+ </ul>
+</section>
+
+<section id="cocok">
+ <h2>Kenapa saya cocok untuk RS Adhyaksa Banten</h2>
+ <div class="fit">
+  <p><b>Stabilitas sistem</b>Saya memulihkan server yang terputus saat ujian dalam sekitar 15 menit karena kabel cadangan sudah disiapkan. Saya terbiasa memikirkan antisipasi.</p>
+  <p><b>Integrasi antar aplikasi</b>Proyek saya menyatukan beberapa sistem dalam satu alur (pembayaran, status pesanan, pengantaran, voucher), mirip kebutuhan menghubungkan modul pendaftaran, pemeriksaan, farmasi, dan penagihan.</p>
+  <p><b>Dukungan pengguna</b>Saya belajar menjelaskan hal teknis kepada orang awam dan menyederhanakan alur berdasarkan masukan pengguna.</p>
+  <p><b>Keamanan data</b>Saya memisahkan hak akses, membatasi data sensitif, tidak meminjamkan akun, tidak menyalin data pasien ke perangkat pribadi, mengikuti SOP atasan, dan mencatat setiap pekerjaan.</p>
+  <p><b>Respons cepat dan kesiapan shift</b>Siap shift pagi, siang, malam, hari libur, dan keadaan darurat. Siap pindah ke Banten dan mulai 2 hari setelah diterima.</p>
+ </div>
+ <p class="note">Saya paham sistem rumah sakit jauh lebih berat dibanding proyek saya: aktif 24 jam, kerahasiaan pasien, dan jejak audit. Karena itu saya siap belajar SIMRS dan mengikuti prosedur.</p>
+</section>
+
+<section id="referensi">
+ <h2>Referensi</h2>
+ <p class="note">Kontak lengkap tersedia atas permintaan atau pada berkas PDF lamaran.</p>
+ <div class="ref ok"><b>Pak Abuy</b>, pemilik warnet (karyawan PT Aqua). Hubungan: pemilik tempat saya maintenance 8 unit komputer.</div>
+ <div class="ref ok"><b>Pak Duduh Durahman</b>, Tata Usaha SMK Informatika CBI. Hubungan: pembimbing saya saat merawat lab komputer sekolah.</div>
+ <div class="ref ok"><b>Pak Apid</b>, mandor event. Hubungan: mandor yang menunjuk saya sebagai koordinator tim.</div>
+ <div class="ref ok"><b>Pak Ando</b>, pelaksana/manager event. Hubungan: atasan di lokasi event.</div>
+ 
+ 
+</section>
+</main>
+
+<footer>
+ <div class="wrap">Moh. Syahdan. Portofolio lamaran Staf TI, RS Adhyaksa Banten.</div>
+</footer>
+
+<script>
+(function(){
+ var btn=document.getElementById('theme'),root=document.documentElement;
+ try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+ btn.addEventListener('click',function(){
+  var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+  var next=dark?'light':'dark';
+  root.setAttribute('data-theme',next);
+  try{localStorage.setItem('theme',next)}catch(e){}
+ });
+})();
+</script>
+</body>
+</html>
